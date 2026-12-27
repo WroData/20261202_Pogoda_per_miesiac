@@ -1,0 +1,9 @@
+# Ustawienia narzędzi. Jak uruchomić testy: README.md
+
+[tool.ruff]
+line-length = 120
+src = ["src", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

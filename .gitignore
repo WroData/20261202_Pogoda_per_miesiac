@@ -1,0 +1,34 @@
+# Dane: pobierają je skrypty z src/ (README.md, „Uruchomienie”)
+/data/
+
+# Notatki wewnętrzne
+/eksperci_i_dystrybucja.md
+/posty_do_grup.md
+/docs/audyt/
+
+# Wyniki modelu pyłu (odtwarza je src/model_pm_ocieplenie.R)
+/wykresy/pm_ocieplenie.png
+/wyniki/pm_ocieplenie_*.csv
+
+# Niepełne wyniki pobierania i pliki tymczasowe
+*.niepelny.csv
+*.part
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+
+# Lokalne ustawienia
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
